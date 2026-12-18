@@ -2,7 +2,7 @@
 
 [日本語](#日本語) | [English](#english)
 
-<img src="images/icon.png" width="30%" align="left">
+<img src="images/icon.png" width="10%" align="left">
 
 AAC Slicer は、AAC（.m4a / .mp4 / .aac）の音声ファイルを、**音質を落とさずに**いくつかの区間に分けて書き出す macOS アプリです。
  
@@ -66,7 +66,7 @@ AAC Slicer は [Sparkle](https://sparkle-project.org)（MIT License）を使用�
  
 ## English
  
-<img src="images/icon.png" width="30%" align="left">
+<img src="images/icon.png" width="10%" align="left">
 
 AAC Slicer is a macOS app that splits AAC audio files (.m4a / .mp4 / .aac) into sections **without any loss in quality**.
  
